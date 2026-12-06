@@ -1,0 +1,12 @@
+/* SkyView Media: global rules shared by every page.
+   Each page's own design is scoped under its root id (#sv, #sva, #svs, #svf, #svt, #pf, #svm-*),
+   so this file only holds what Systeme.io used to provide around the page. */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;padding:0;background:#fff;-webkit-font-smoothing:antialiased}
+main{display:block}
+/* keep in-page anchors (#s1, #ipApply, #sv-cl ...) clear of the sticky header */
+[id]{scroll-margin-top:84px}
+.skip-link{position:absolute;left:-9999px;top:8px;z-index:10001;background:#F58A0D;color:#201000;font:700 .85rem 'Montserrat',sans-serif;padding:10px 16px;border-radius:6px;text-decoration:none}
+.skip-link:focus{left:8px}
+/* floating WhatsApp buttons and mobile action bars sit outside each page's root, so they need the no-underline rule here */
+#sv-wa,#sv-bar a,.svwa,.svbar a,#pf-wa{text-decoration:none}

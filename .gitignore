@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependencies and build output (none are used today, kept for future tooling)
+node_modules/
+dist/
+.cache/
+
+# Local environment and logs
+.env
+.env.*
+*.log
+
+# Hosting tool state
+.netlify/
+.wrangler/
+.vercel/
+
+# Backups
+*.bak
+*.zip

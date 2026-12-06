@@ -1,0 +1,27 @@
+/* SkyView Media: shared site header (design taken from the homepage nav styles) */
+#site-header{--b:#266FBA;--bd:#1c5a9e;--bx:#12427a;--o:#F58A0D;--tx:#14213D;--ln:#dde5ef;
+position:sticky;top:0;z-index:9000;background:#fff;color:var(--tx);border-bottom:1px solid var(--ln);
+font-family:'Poppins',sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+#site-header *,#site-header *::before,#site-header *::after{box-sizing:border-box;margin:0;padding:0}
+#site-header a{text-decoration:none;color:inherit}
+#site-header :focus-visible{outline:2px solid var(--o);outline-offset:3px}
+#site-header .w{max-width:1160px;margin:0 auto;padding:0 32px}
+#site-header .nv{display:flex;align-items:center;justify-content:space-between;height:74px}
+#site-header .logo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.3rem;color:var(--bd);letter-spacing:-.01em}
+#site-header .logo i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--o);margin-left:3px}
+#site-header .nl{display:flex;align-items:center;gap:24px;font-size:.86rem;font-weight:500}
+#site-header .nl a:not(.btn):hover,#site-header .nl a.on:not(.btn){color:var(--b)}
+#site-header .nl a.on:not(.btn){font-weight:600}
+#site-header .btn{font-family:'Montserrat',sans-serif;font-weight:700;font-size:.8rem;padding:11px 22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s;white-space:nowrap}
+#site-header .bo{background:var(--o);color:#201000}
+#site-header .bo:hover{background:#ffa02e}
+#site-header .tg{display:none;background:none;border:1px solid var(--ln);border-radius:6px;width:44px;height:44px;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+#site-header .tg span{width:20px;height:2px;background:var(--bd)}
+@media(max-width:1060px){
+#site-header .w{padding:0 24px}
+#site-header .tg{display:flex}
+#site-header .nl{display:none;position:absolute;top:74px;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--ln);font-size:.95rem}
+#site-header .nl.open{display:flex}
+#site-header .nl a:not(.btn){padding:14px 0;border-bottom:1px solid var(--ln)}
+#site-header .nl .btn{margin-top:16px;padding:15px 30px;font-size:.86rem}
+}

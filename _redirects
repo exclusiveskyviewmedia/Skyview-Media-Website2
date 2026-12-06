@@ -1,0 +1,16 @@
+# Old Systeme.io URLs -> new files (works on Netlify and Cloudflare Pages)
+/about-us                 /pages/about-us.html                 301
+/our-services             /pages/our-services.html             301
+/portfolio                /pages/portfolio.html                301
+/testimonials             /pages/testimonials.html             301
+/faq                      /pages/faq.html                      301
+/apply-for-internship     /pages/apply-for-internship.html     301
+/contact                  /pages/contact.html                  301
+/chat-with-us             /pages/start-my-campaign.html        301
+/chat                     /pages/start-my-campaign.html        301
+/start-my-campaign        /pages/start-my-campaign.html        301
+/book-a-call              /pages/book-a-call.html              301
+/schedule-an-office-visit /pages/schedule-an-office-visit.html 301
+/officevisit              /pages/schedule-an-office-visit.html 301
+/sales-funnel-audit       /pages/sales-funnel-audit.html       301
+/brand-score-test         /pages/brand-score-test.html         301

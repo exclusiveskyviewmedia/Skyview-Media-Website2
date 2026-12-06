@@ -1,0 +1,172 @@
+/*
+SKYVIEW MEDIA | CHAT WITH US PAGE
+   Systeme.io compatible. No header or footer. Paste into a Custom HTML block.
+   The main button opens the SkyView Media WhatsApp chat link.
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap');
+
+#svm-chat-wrap {
+  --blue: #266FBA;
+  --gold: #FF8B00;
+  --ink: #14213D;
+  --muted: #667085;
+  --border: #E2E8F0;
+  --bg: #F7F9FC;
+
+  font-family: 'Poppins', Arial, sans-serif;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: left;
+}
+#svm-chat-wrap *, #svm-chat-wrap *::before, #svm-chat-wrap *::after { box-sizing: border-box; }
+
+#svm-chat-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(20,33,61,0.08);
+  overflow: hidden;
+}
+
+#svm-chat-header {
+  background: linear-gradient(135deg, var(--blue) 0%, #1c5a9e 100%);
+  padding: 34px 30px 28px 30px;
+  text-align: center;
+}
+#svm-chat-header img {
+  display: block;
+  margin: 0 auto 14px auto;
+  width: 130px;
+  max-width: 50%;
+  height: auto;
+}
+#svm-chat-header h2 {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 29px;
+  color: #ffffff;
+}
+#svm-chat-header p {
+  margin: 8px 0 0 0;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: rgba(255,255,255,0.88);
+}
+#svm-chat-header .gold-rule {
+  width: 46px; height: 3px; background: var(--gold);
+  border-radius: 2px; margin: 14px auto 0 auto;
+}
+
+#svm-chat-body { padding: 28px 30px 32px 30px; }
+
+/* Sample conversation */
+#svm-chat-wrap .svm-thread {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 24px;
+}
+#svm-chat-wrap .svm-bubble {
+  max-width: 88%;
+  padding: 11px 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 21px;
+  margin: 0 0 10px 0;
+}
+#svm-chat-wrap .svm-bubble.svm-in {
+  background: #ffffff;
+  color: var(--ink);
+  border: 1px solid var(--border);
+  border-top-left-radius: 3px;
+}
+#svm-chat-wrap .svm-bubble.svm-out {
+  background: var(--blue);
+  color: #ffffff;
+  margin-left: auto;
+  border-top-right-radius: 3px;
+}
+#svm-chat-wrap .svm-bubble:last-child { margin-bottom: 0; }
+#svm-chat-wrap .svm-who {
+  display: block;
+  margin-bottom: 2px;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--blue);
+}
+
+#svm-chat-wrap h3 {
+  margin: 0 0 10px 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 15px;
+  color: var(--ink);
+}
+#svm-chat-wrap .svm-list { list-style: none; margin: 0 0 24px 0; padding: 0; }
+#svm-chat-wrap .svm-list li {
+  position: relative;
+  margin: 0 0 9px 0;
+  padding-left: 24px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--muted);
+}
+#svm-chat-wrap .svm-list li::before {
+  content: "\2713";
+  position: absolute; left: 0; top: 0;
+  font-weight: 700; color: var(--gold);
+}
+
+#svm-chat-btn {
+  display: block;
+  width: 100%;
+  padding: 16px 20px;
+  background: linear-gradient(135deg, #ffaa1a, var(--gold));
+  color: #ffffff;
+  text-align: center;
+  text-decoration: none;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border-radius: 8px;
+  box-shadow: 0 8px 22px rgba(255,139,0,0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+#svm-chat-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(255,139,0,0.45); color: #ffffff; }
+#svm-chat-btn:focus-visible { outline: 3px solid rgba(38,111,186,.45); outline-offset: 3px; }
+
+#svm-chat-note {
+  margin: 14px 0 0 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 18px;
+}
+
+#svm-chat-wrap .svm-more {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 13px;
+  line-height: 21px;
+  color: var(--muted);
+}
+#svm-chat-wrap .svm-more a { color: var(--blue); font-weight: 600; text-decoration: none; }
+#svm-chat-wrap .svm-more a:hover { text-decoration: underline; }
+
+@media (max-width: 480px) {
+  #svm-chat-header { padding: 28px 20px 22px 20px; }
+  #svm-chat-body { padding: 22px 18px 26px 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #svm-chat-btn { transition: none; }
+}

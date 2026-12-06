@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600&display=swap');
+
+#svm-form-wrap {
+  --blue: #266FBA;
+  --gold: #FF8B00;
+  --ink: #14213D;
+  --muted: #667085;
+  --border: #E2E8F0;
+  --bg: #F7F9FC;
+
+  font-family: 'Poppins', Arial, sans-serif;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+#svm-form-wrap *, #svm-form-wrap *::before, #svm-form-wrap *::after { box-sizing: border-box; }
+
+#svm-form-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 10px 40px rgba(20,33,61,0.08);
+  overflow: hidden;
+}
+
+#svm-form-header {
+  background: linear-gradient(135deg, var(--blue) 0%, #1c5a9e 100%);
+  padding: 34px 30px 28px 30px;
+  text-align: center;
+}
+#svm-form-header img {
+  display: block;
+  margin: 0 auto 14px auto;
+  width: 130px;
+  max-width: 50%;
+  height: auto;
+}
+#svm-form-header h2 {
+  margin: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 700;
+  font-size: 21px;
+  line-height: 28px;
+  color: #ffffff;
+}
+#svm-form-header p {
+  margin: 8px 0 0 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 13.5px;
+  line-height: 20px;
+  color: rgba(255,255,255,0.85);
+}
+#svm-form-header .gold-rule {
+  width: 46px;
+  height: 3px;
+  background: var(--gold);
+  border-radius: 2px;
+  margin: 14px auto 0 auto;
+}
+
+#svm-form-body { padding: 30px 30px 32px 30px; }
+
+.svm-field { margin-bottom: 18px; }
+.svm-field label {
+  display: block;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 7px;
+  letter-spacing: 0.2px;
+}
+.svm-field label .req { color: var(--gold); margin-left: 2px; }
+.svm-field input,
+.svm-field select {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: 'Poppins', Arial, sans-serif;
+  font-size: 14.5px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1.5px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+.svm-field input:focus,
+.svm-field select:focus {
+  border-color: var(--blue);
+  background: #ffffff;
+}
+.svm-row { display: flex; gap: 12px; }
+.svm-row .svm-field { flex: 1; margin-bottom: 18px; }
+
+#svm-submit-btn {
+  width: 100%;
+  padding: 15px 20px;
+  margin-top: 6px;
+  background: linear-gradient(135deg, #ffaa1a, var(--gold));
+  color: #ffffff;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+  box-shadow: 0 8px 22px rgba(255,139,0,0.35);
+}
+#svm-submit-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(255,139,0,0.45); }
+#svm-submit-btn:disabled { opacity: 0.65; cursor: not-allowed; transform: none; }
+
+#svm-note {
+  margin-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 18px;
+}
+
+#svm-success, #svm-error {
+  display: none;
+  padding: 30px 30px 34px 30px;
+  text-align: center;
+}
+#svm-success .svm-icon {
+  width: 56px; height: 56px; border-radius: 50%;
+  background: #e9f7ef; color: #1ea672;
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px auto; font-size: 28px;
+}
+#svm-success h3 {
+  margin: 0 0 10px 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 19px; color: var(--ink);
+}
+#svm-success p {
+  margin: 0; font-size: 14.5px; line-height: 22px; color: var(--muted);
+}
+#svm-success .svm-redirect-note {
+  margin-top: 16px; font-size: 12.5px; color: var(--blue); font-weight: 600;
+}
+#svm-error h3 { font-family:'Montserrat',Arial,sans-serif; font-size:17px; color:#c0392b; margin:0 0 8px 0;}
+#svm-error p { font-size:14px; color: var(--muted); margin:0; }
+
+@media (max-width: 480px) {
+  .svm-row { flex-direction: column; gap: 0; }
+  #svm-form-header { padding: 28px 20px 22px 20px; }
+  #svm-form-body { padding: 24px 20px 26px 20px; }
+}

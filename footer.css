@@ -1,0 +1,15 @@
+/* SkyView Media: shared site footer (design taken from the homepage footer styles) */
+#site-footer{--bx:#12427a;--o:#F58A0D;background:var(--bx);color:rgba(255,255,255,.85);padding:48px 0 32px;font-family:'Poppins',sans-serif;font-size:.88rem;line-height:1.7;-webkit-font-smoothing:antialiased;position:relative;z-index:2}
+#site-footer *,#site-footer *::before,#site-footer *::after{box-sizing:border-box;margin:0;padding:0}
+#site-footer a{text-decoration:none;color:inherit}
+#site-footer :focus-visible{outline:2px solid var(--o);outline-offset:3px}
+#site-footer .w{max-width:1160px;margin:0 auto;padding:0 32px}
+#site-footer .fr{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.2)}
+#site-footer .logo{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.3rem;color:#fff;letter-spacing:-.01em}
+#site-footer .logo i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--o);margin-left:3px}
+#site-footer .fr p{max-width:380px;margin-top:10px}
+#site-footer .fr nav{display:flex;gap:10px 24px;flex-wrap:wrap;align-items:flex-start;max-width:560px}
+#site-footer .fr nav a:hover,#site-footer .cp a:hover{color:var(--o)}
+#site-footer .cp{padding-top:22px;font-size:.8rem;color:rgba(255,255,255,.7)}
+@media(max-width:960px){#site-footer .w{padding:0 24px}}
+@media(max-width:760px){#site-footer{padding-bottom:96px}} /* clears the fixed mobile action bars */
